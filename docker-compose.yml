@@ -1,5 +1,3 @@
-version: '3.4'
-
 services:
 
   server:
@@ -13,7 +11,7 @@ services:
       - mongodb
 
   mongodb:
-    image: mongo:latest
+    image: mongo:3.6
     container_name: "mongodb"
     environment:
       - MONGO_DATA_DIR=/data/db
